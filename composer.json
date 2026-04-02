@@ -16,7 +16,7 @@
   },
   "autoload": {
     "psr-4": {
-      "validators\\": "src/"
+      "habab0\\Validators\\": "src/"
     }
   }
 }

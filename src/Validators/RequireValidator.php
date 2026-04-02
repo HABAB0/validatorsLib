@@ -1,6 +1,6 @@
 <?php
 
-namespace YourName\Validators\Validators;
+namespace habab0\validators\validators;
 
 use Src\Validator\AbstractValidator;
 
