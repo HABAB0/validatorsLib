@@ -10,6 +10,8 @@ class RequireValidator extends AbstractValidator
 
     public function rule(): bool
     {
-        return !empty($this->value) || $this->value === '0';
+        return $this->value !== null
+            && $this->value !== ''
+            && trim((string)$this->value) !== '';
     }
 }
