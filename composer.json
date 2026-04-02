@@ -1,0 +1,22 @@
+{
+  "name": "habab0/validators",
+  "description": "Module for working with validators ",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "HABAB0",
+      "email": "tolya.shaprove@mail.ru"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": "^8.2",
+    "illuminate/database": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "validators\\": "src/"
+    }
+  }
+}
