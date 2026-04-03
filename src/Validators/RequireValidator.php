@@ -6,12 +6,11 @@ use Src\Validator\AbstractValidator;
 
 class RequireValidator extends AbstractValidator
 {
-    protected string $message = 'Поле :field обязательно для заполнения';
+
+    protected string $message = 'Field :field is required';
 
     public function rule(): bool
     {
-        return $this->value !== null
-            && $this->value !== ''
-            && trim((string)$this->value) !== '';
+        return !empty($this->value);
     }
 }
